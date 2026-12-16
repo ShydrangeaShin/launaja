@@ -1,0 +1,89 @@
+:root {
+  --bs-primary: #0f6e6e;
+  --bs-primary-rgb: 15, 110, 110;
+  --bs-body-bg: #f7f9fa;
+  --bs-body-color: #16222a;
+  --bs-border-color: #dce4e8;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #0f6e6e !important;
+}
+
+.nav-link.active {
+  color: #0f6e6e !important;
+  font-weight: 600;
+  border-bottom: 2px solid #0f6e6e;
+}
+
+.card {
+  border: 1px solid #dce4e8;
+  border-radius: 0.5rem;
+  box-shadow: none;
+}
+
+.stat-card {
+  transition:
+    transform 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  border-color: #0f6e6e;
+}
+
+.btn-primary {
+  --bs-btn-bg: #0f6e6e;
+  --bs-btn-border-color: #0f6e6e;
+  --bs-btn-hover-bg: #0b5555;
+  --bs-btn-hover-border-color: #0b5555;
+  --bs-btn-active-bg: #094444;
+  --bs-btn-active-border-color: #094444;
+}
+
+.angka {
+  font-variant-numeric: tabular-nums;
+}
+
+.table th {
+  font-weight: 600;
+  color: #475569;
+  background-color: #f1f5f7;
+  white-space: nowrap;
+}
+
+.badge-proses {
+  background-color: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fde68a;
+}
+
+.badge-selesai {
+  background-color: #dcfce7;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+}
+
+.badge-diambil {
+  background-color: #e2e8f0;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+:focus-visible {
+  outline: 2px solid #0f6e6e;
+  outline-offset: 2px;
+}

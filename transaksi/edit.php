@@ -43,7 +43,7 @@ require_once '../includes/header.php';
 
 <div class="row justify-content-center">
     <div class="col-md-6">
-        <h1 class="h3 fw-bold mb-3">Perbarui Status Transaksi</h1>
+        <h1 class="h3 fw-bold mb-3">Perbarui status transaksi</h1>
         <div class="card">
             <div class="card-body p-4">
                 <div class="mb-3 p-3 bg-light rounded border">
@@ -54,11 +54,11 @@ require_once '../includes/header.php';
 
                 <form method="post">
                     <div class="mb-3">
-                        <label for="berat_kg" class="form-label">Berat Cucian (Kg)</label>
+                        <label for="berat_kg" class="form-label">Berat cucian (kg)</label>
                         <input type="number" id="berat_kg" name="berat_kg" step="0.1" min="0.1" class="form-control" value="<?= $row['berat_kg'] ?>" required>
                     </div>
                     <div class="mb-4">
-                        <label for="status" class="form-label">Status Cucian</label>
+                        <label for="status" class="form-label">Status cucian</label>
                         <select id="status" name="status" class="form-select" required>
                             <?php foreach (['Proses', 'Selesai', 'Diambil'] as $st): ?>
                                 <option value="<?= $st ?>" <?= $row['status'] === $st ? 'selected' : '' ?>><?= $st ?></option>
@@ -66,7 +66,7 @@ require_once '../includes/header.php';
                         </select>
                     </div>
                     <div class="d-flex gap-2">
-                        <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+                        <button type="submit" class="btn btn-primary">Simpan perubahan</button>
                         <a href="index.php" class="btn btn-outline-secondary">Batal</a>
                     </div>
                 </form>

@@ -29,10 +29,10 @@ require_once '../includes/header.php';
 
 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
     <div>
-        <h1 class="h3 fw-bold mb-1">Data Petugas</h1>
+        <h1 class="h3 fw-bold mb-1">Data petugas</h1>
         <p class="text-secondary mb-0">Akun admin/petugas yang berhak mencatat dan memperbarui transaksi.</p>
     </div>
-    <a href="tambah.php" class="btn btn-primary">Tambah Petugas</a>
+    <a href="tambah.php" class="btn btn-primary">Tambah petugas</a>
 </div>
 
 <?php if ($pesan === 'simpan'): ?>
@@ -53,7 +53,7 @@ require_once '../includes/header.php';
             <thead>
                 <tr>
                     <th style="width: 60px;">No</th>
-                    <th>Nama Petugas</th>
+                    <th>Nama petugas</th>
                     <th>Username</th>
                     <th class="text-end" style="width: 170px;">Aksi</th>
                 </tr>
@@ -67,7 +67,13 @@ require_once '../includes/header.php';
                     <td class="text-end">
                         <a href="edit.php?id=<?= $row['id_user'] ?>" class="btn btn-outline-secondary btn-sm">Ubah</a>
                         <?php if ((int) $row['id_user'] !== (int) $_SESSION['id_user']): ?>
-                            <a href="index.php?hapus=<?= $row['id_user'] ?>" class="btn btn-outline-danger btn-sm" onclick="return confirm('Hapus petugas ini?')">Hapus</a>
+                            <div class="dropdown d-inline-block">
+                                <button class="btn btn-outline-danger btn-sm" type="button" data-bs-toggle="dropdown" aria-expanded="false">Hapus</button>
+                                <div class="dropdown-menu dropdown-menu-end p-2">
+                                    <p class="small text-secondary px-2 mb-2">Yakin ingin menghapus petugas ini?</p>
+                                    <a href="index.php?hapus=<?= $row['id_user'] ?>" class="dropdown-item text-danger rounded-1">Ya, hapus petugas</a>
+                                </div>
+                            </div>
                         <?php endif; ?>
                     </td>
                 </tr>

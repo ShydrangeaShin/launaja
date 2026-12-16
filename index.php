@@ -22,17 +22,17 @@ require_once 'includes/header.php';
 
 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
     <div>
-        <h1 class="h3 fw-bold mb-1">Ringkasan Operasional</h1>
+        <h1 class="h3 fw-bold mb-1">Ringkasan operasional</h1>
         <p class="text-secondary mb-0">Pantau antrean cucian aktif dan catat pesanan baru.</p>
     </div>
-    <a href="/launaja/transaksi/tambah.php" class="btn btn-primary">Catat Transaksi</a>
+    <a href="/launaja/transaksi/tambah.php" class="btn btn-primary">Catat transaksi</a>
 </div>
 
 <div class="row g-3 mb-4">
     <div class="col-6 col-lg-3">
         <div class="card stat-card h-100">
             <div class="card-body">
-                <div class="text-secondary small mb-1">Sedang Diproses</div>
+                <div class="text-secondary small mb-1">Sedang diproses</div>
                 <div class="h3 fw-bold angka mb-0"><?= $jml_proses ?></div>
             </div>
         </div>
@@ -40,7 +40,7 @@ require_once 'includes/header.php';
     <div class="col-6 col-lg-3">
         <div class="card stat-card h-100">
             <div class="card-body">
-                <div class="text-secondary small mb-1">Siap Diambil</div>
+                <div class="text-secondary small mb-1">Siap diambil</div>
                 <div class="h3 fw-bold angka mb-0"><?= $jml_selesai ?></div>
             </div>
         </div>
@@ -48,7 +48,7 @@ require_once 'includes/header.php';
     <div class="col-6 col-lg-3">
         <div class="card stat-card h-100">
             <div class="card-body">
-                <div class="text-secondary small mb-1">Total Pelanggan</div>
+                <div class="text-secondary small mb-1">Total pelanggan</div>
                 <div class="h3 fw-bold angka mb-0"><?= $jml_pelanggan ?></div>
             </div>
         </div>
@@ -56,7 +56,7 @@ require_once 'includes/header.php';
     <div class="col-6 col-lg-3">
         <div class="card stat-card h-100">
             <div class="card-body">
-                <div class="text-secondary small mb-1">Total Pemasukan</div>
+                <div class="text-secondary small mb-1">Total pemasukan</div>
                 <div class="h3 fw-bold angka mb-0">Rp <?= number_format($total_masuk, 0, ',', '.') ?></div>
             </div>
         </div>
@@ -65,8 +65,8 @@ require_once 'includes/header.php';
 
 <div class="card">
     <div class="card-header bg-white d-flex justify-content-between align-items-center py-3">
-        <h2 class="h6 fw-bold mb-0">Cucian Aktif (Belum Diambil)</h2>
-        <a href="/launaja/transaksi/index.php" class="btn btn-outline-secondary btn-sm">Lihat Semua</a>
+        <h2 class="h6 fw-bold mb-0">Cucian aktif (belum diambil)</h2>
+        <a href="/launaja/transaksi/index.php" class="btn btn-outline-secondary btn-sm">Lihat semua</a>
     </div>
     <div class="table-responsive">
         <table class="table table-hover align-middle mb-0">
@@ -98,7 +98,7 @@ require_once 'includes/header.php';
                         </span>
                     </td>
                     <td class="text-end">
-                        <a href="/launaja/transaksi/edit.php?id=<?= $row['id_transaksi'] ?>" class="btn btn-outline-primary btn-sm">Perbarui Status</a>
+                        <a href="/launaja/transaksi/edit.php?id=<?= $row['id_transaksi'] ?>" class="btn btn-outline-primary btn-sm">Perbarui status</a>
                     </td>
                 </tr>
                 <?php endwhile; ?>

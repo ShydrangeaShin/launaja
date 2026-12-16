@@ -30,10 +30,10 @@ require_once '../includes/header.php';
 
 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
     <div>
-        <h1 class="h3 fw-bold mb-1">Transaksi Cucian</h1>
+        <h1 class="h3 fw-bold mb-1">Transaksi cucian</h1>
         <p class="text-secondary mb-0">Catatan penerimaan cucian, status pengerjaan, dan petugas penanggung jawab.</p>
     </div>
-    <a href="tambah.php" class="btn btn-primary">Catat Transaksi</a>
+    <a href="tambah.php" class="btn btn-primary">Catat transaksi</a>
 </div>
 
 <?php if ($pesan === 'simpan'): ?>
@@ -50,9 +50,9 @@ require_once '../includes/header.php';
             <thead>
                 <tr>
                     <th>No</th>
-                    <th>Tgl Masuk</th>
+                    <th>Tanggal masuk</th>
                     <th>Pelanggan</th>
-                    <th>Jenis Cucian</th>
+                    <th>Jenis cucian</th>
                     <th class="text-end">Berat</th>
                     <th class="text-end">Total</th>
                     <th>Status</th>
@@ -83,9 +83,15 @@ require_once '../includes/header.php';
                     <td><span class="badge <?= $badge ?>"><?= htmlspecialchars($row['status']) ?></span></td>
                     <td class="text-secondary small"><?= htmlspecialchars($row['nama_petugas']) ?></td>
                     <td class="text-end text-nowrap">
-                        <a href="edit.php?id=<?= $row['id_transaksi'] ?>" class="btn btn-outline-primary btn-sm">Perbarui Status</a>
+                        <a href="edit.php?id=<?= $row['id_transaksi'] ?>" class="btn btn-outline-primary btn-sm">Perbarui status</a>
                         <a href="https://wa.me/<?= $wa_hp ?>?text=<?= $wa_text ?>" target="_blank" rel="noopener" class="btn btn-outline-success btn-sm">Kabari WA</a>
-                        <a href="index.php?hapus=<?= $row['id_transaksi'] ?>" class="btn btn-outline-danger btn-sm" onclick="return confirm('Hapus transaksi ini?')">Hapus</a>
+                        <div class="dropdown d-inline-block">
+                            <button class="btn btn-outline-danger btn-sm" type="button" data-bs-toggle="dropdown" aria-expanded="false">Hapus</button>
+                            <div class="dropdown-menu dropdown-menu-end p-2">
+                                <p class="small text-secondary px-2 mb-2">Yakin ingin menghapus transaksi ini?</p>
+                                <a href="index.php?hapus=<?= $row['id_transaksi'] ?>" class="dropdown-item text-danger rounded-1">Ya, hapus transaksi</a>
+                            </div>
+                        </div>
                     </td>
                 </tr>
                 <?php endwhile; ?>

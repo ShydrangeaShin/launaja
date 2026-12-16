@@ -33,23 +33,23 @@ require_once '../includes/header.php';
 
 <div class="row justify-content-center">
     <div class="col-md-6">
-        <h1 class="h3 fw-bold mb-3">Catat Transaksi Baru</h1>
+        <h1 class="h3 fw-bold mb-3">Catat transaksi baru</h1>
         <div class="card">
             <div class="card-body p-4">
                 <form method="post">
                     <div class="mb-3">
                         <label for="id_pelanggan" class="form-label">Pelanggan</label>
                         <select id="id_pelanggan" name="id_pelanggan" class="form-select" required>
-                            <option value="">-- Pilih Pelanggan --</option>
+                            <option value="">-- Pilih pelanggan --</option>
                             <?php while ($p = mysqli_fetch_assoc($pelanggan_list)): ?>
                                 <option value="<?= $p['id_pelanggan'] ?>"><?= htmlspecialchars($p['nama']) ?> (<?= htmlspecialchars($p['no_hp']) ?>)</option>
                             <?php endwhile; ?>
                         </select>
                     </div>
                     <div class="mb-3">
-                        <label for="id_jenis" class="form-label">Jenis Cucian</label>
+                        <label for="id_jenis" class="form-label">Jenis cucian</label>
                         <select id="id_jenis" name="id_jenis" class="form-select" required>
-                            <option value="">-- Pilih Layanan --</option>
+                            <option value="">-- Pilih layanan --</option>
                             <?php while ($j = mysqli_fetch_assoc($jenis_list)): ?>
                                 <option value="<?= $j['id_jenis'] ?>"><?= htmlspecialchars($j['nama_jenis']) ?> - Rp <?= number_format($j['harga_per_kg'], 0, ',', '.') ?>/kg</option>
                             <?php endwhile; ?>
@@ -57,16 +57,16 @@ require_once '../includes/header.php';
                     </div>
                     <div class="row g-3 mb-4">
                         <div class="col-sm-6">
-                            <label for="tgl_masuk" class="form-label">Tanggal Masuk</label>
+                            <label for="tgl_masuk" class="form-label">Tanggal masuk</label>
                             <input type="date" id="tgl_masuk" name="tgl_masuk" class="form-control" value="<?= date('Y-m-d') ?>" required>
                         </div>
                         <div class="col-sm-6">
-                            <label for="berat_kg" class="form-label">Berat Cucian (Kg)</label>
+                            <label for="berat_kg" class="form-label">Berat cucian (kg)</label>
                             <input type="number" id="berat_kg" name="berat_kg" step="0.1" min="0.1" class="form-control" placeholder="Contoh: 2.5" required>
                         </div>
                     </div>
                     <div class="d-flex gap-2">
-                        <button type="submit" class="btn btn-primary">Simpan Transaksi</button>
+                        <button type="submit" class="btn btn-primary">Catat transaksi</button>
                         <a href="index.php" class="btn btn-outline-secondary">Batal</a>
                     </div>
                 </form>

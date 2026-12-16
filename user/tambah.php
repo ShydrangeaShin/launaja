@@ -25,7 +25,7 @@ require_once '../includes/header.php';
 
 <div class="row justify-content-center">
     <div class="col-md-6">
-        <h1 class="h3 fw-bold mb-3">Tambah Akun Petugas</h1>
+        <h1 class="h3 fw-bold mb-3">Tambah akun petugas</h1>
         <div class="card">
             <div class="card-body p-4">
                 <?php if ($error): ?>
@@ -33,7 +33,7 @@ require_once '../includes/header.php';
                 <?php endif; ?>
                 <form method="post">
                     <div class="mb-3">
-                        <label for="nama" class="form-label">Nama Petugas</label>
+                        <label for="nama" class="form-label">Nama petugas</label>
                         <input type="text" id="nama" name="nama" class="form-control" required>
                     </div>
                     <div class="mb-3">
@@ -45,7 +45,7 @@ require_once '../includes/header.php';
                         <input type="password" id="password" name="password" class="form-control" required>
                     </div>
                     <div class="d-flex gap-2">
-                        <button type="submit" class="btn btn-primary">Simpan Petugas</button>
+                        <button type="submit" class="btn btn-primary">Simpan petugas</button>
                         <a href="index.php" class="btn btn-outline-secondary">Batal</a>
                     </div>
                 </form>

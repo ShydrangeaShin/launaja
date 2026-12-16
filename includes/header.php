@@ -14,7 +14,7 @@ $uri = $_SERVER['PHP_SELF'];
 <body>
 <a href="#konten-utama" class="visually-hidden-focusable p-2 bg-white border">Langsung ke konten</a>
 
-<nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+<nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top app-navbar">
     <div class="container">
         <a class="navbar-brand" href="/launaja/index.php">Launaja</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navUtama" aria-controls="navUtama" aria-expanded="false" aria-label="Buka menu">
@@ -32,7 +32,7 @@ $uri = $_SERVER['PHP_SELF'];
                     <a class="nav-link <?= str_contains($uri, '/pelanggan/') ? 'active' : '' ?>" href="/launaja/pelanggan/index.php">Pelanggan</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link <?= str_contains($uri, '/jenis_cucian/') ? 'active' : '' ?>" href="/launaja/jenis_cucian/index.php">Jenis Cucian</a>
+                    <a class="nav-link <?= str_contains($uri, '/jenis_cucian/') ? 'active' : '' ?>" href="/launaja/jenis_cucian/index.php">Jenis cucian</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link <?= str_contains($uri, '/user/') ? 'active' : '' ?>" href="/launaja/user/index.php">Petugas</a>

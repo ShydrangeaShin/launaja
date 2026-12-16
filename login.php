@@ -37,9 +37,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body class="justify-content-center align-items-center p-3">
 
-<div class="card w-100" style="max-width: 400px;">
+<div class="card login-card w-100">
     <div class="card-body p-4">
-        <h1 class="h4 fw-bold mb-1" style="color: #0f6e6e;">Launaja</h1>
+        <h1 class="h4 fw-bold text-primary mb-1">Launaja</h1>
         <p class="text-secondary small mb-4">Masuk sebagai petugas untuk mengelola cucian dan transaksi.</p>
 
         <?php if ($error): ?>
@@ -55,8 +55,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <label for="password" class="form-label">Password</label>
                 <input type="password" id="password" name="password" class="form-control" required>
             </div>
-            <button type="submit" class="btn btn-primary w-100">Masuk ke Sistem</button>
+            <button type="submit" class="btn btn-primary w-100">Masuk ke sistem</button>
         </form>
+        <hr class="my-3">
+        <div class="text-center">
+            <a href="/launaja/track.php" class="text-decoration-none small">
+                Pelanggan? Cek status cucian di sini
+            </a>
+        </div>
     </div>
 </div>
 

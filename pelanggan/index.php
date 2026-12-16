@@ -25,10 +25,10 @@ require_once '../includes/header.php';
 
 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
     <div>
-        <h1 class="h3 fw-bold mb-1">Data Pelanggan</h1>
+        <h1 class="h3 fw-bold mb-1">Data pelanggan</h1>
         <p class="text-secondary mb-0">Kelola daftar pelanggan yang menggunakan jasa laundry.</p>
     </div>
-    <a href="tambah.php" class="btn btn-primary">Tambah Pelanggan</a>
+    <a href="tambah.php" class="btn btn-primary">Tambah pelanggan</a>
 </div>
 
 <?php if ($pesan === 'simpan'): ?>
@@ -47,7 +47,7 @@ require_once '../includes/header.php';
             <thead>
                 <tr>
                     <th style="width: 60px;">No</th>
-                    <th>Nama Pelanggan</th>
+                    <th>Nama pelanggan</th>
                     <th>Nomor HP / WA</th>
                     <th>Alamat</th>
                     <th class="text-end" style="width: 170px;">Aksi</th>
@@ -65,7 +65,13 @@ require_once '../includes/header.php';
                     <td><?= htmlspecialchars($row['alamat']) ?></td>
                     <td class="text-end">
                         <a href="edit.php?id=<?= $row['id_pelanggan'] ?>" class="btn btn-outline-secondary btn-sm">Ubah</a>
-                        <a href="index.php?hapus=<?= $row['id_pelanggan'] ?>" class="btn btn-outline-danger btn-sm" onclick="return confirm('Hapus pelanggan ini?')">Hapus</a>
+                        <div class="dropdown d-inline-block">
+                            <button class="btn btn-outline-danger btn-sm" type="button" data-bs-toggle="dropdown" aria-expanded="false">Hapus</button>
+                            <div class="dropdown-menu dropdown-menu-end p-2">
+                                <p class="small text-secondary px-2 mb-2">Yakin ingin menghapus pelanggan ini?</p>
+                                <a href="index.php?hapus=<?= $row['id_pelanggan'] ?>" class="dropdown-item text-danger rounded-1">Ya, hapus pelanggan</a>
+                            </div>
+                        </div>
                     </td>
                 </tr>
                 <?php endwhile; ?>

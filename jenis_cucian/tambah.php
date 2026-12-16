@@ -20,20 +20,20 @@ require_once '../includes/header.php';
 
 <div class="row justify-content-center">
     <div class="col-md-6">
-        <h1 class="h3 fw-bold mb-3">Tambah Jenis Cucian</h1>
+        <h1 class="h3 fw-bold mb-3">Tambah jenis cucian</h1>
         <div class="card">
             <div class="card-body p-4">
                 <form method="post">
                     <div class="mb-3">
-                        <label for="nama_jenis" class="form-label">Nama Layanan</label>
-                        <input type="text" id="nama_jenis" name="nama_jenis" class="form-control" placeholder="Contoh: Cuci Ekspres 1 Hari" required>
+                        <label for="nama_jenis" class="form-label">Nama layanan</label>
+                        <input type="text" id="nama_jenis" name="nama_jenis" class="form-control" placeholder="Contoh: Cuci ekspres 1 hari" required>
                     </div>
                     <div class="mb-4">
-                        <label for="harga_per_kg" class="form-label">Harga per Kg (Rp)</label>
+                        <label for="harga_per_kg" class="form-label">Harga per kg (Rp)</label>
                         <input type="number" id="harga_per_kg" name="harga_per_kg" min="500" step="500" class="form-control" required>
                     </div>
                     <div class="d-flex gap-2">
-                        <button type="submit" class="btn btn-primary">Simpan Layanan</button>
+                        <button type="submit" class="btn btn-primary">Simpan layanan</button>
                         <a href="index.php" class="btn btn-outline-secondary">Batal</a>
                     </div>
                 </form>
